@@ -5,7 +5,7 @@ Explosion action
          "type": "create_expanded_potato_cannon:explosion",
          "radius": 2.0, //Determines explosion power, including damage.
          "causes_fire": false, //Determines if the explosion causes fire
-         "interaction": "block" //values: "none", "mob", "block", "tnt" - Essentially determines how the explosion behaves.
+         "interaction": "block" //values: "none", "mob", "block", "tnt"
        }
 
 //Lightning action (Add both if you want it to work as intended)
