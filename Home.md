@@ -7,6 +7,7 @@ Explosion action
 >     "causes_fire": false, //Determines if the explosion causes fire
 >     "interaction": "block" //values: "none", "mob", "block", "tnt" - Essentially determines how the explosion behaves.
 >   }
+
 //Lightning action (Add both if you want it to work as intended)
 > "on_entity_hit": {
 >     "type": "create_expanded_potato_cannon:lightning_strike"
