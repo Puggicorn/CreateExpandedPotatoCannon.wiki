@@ -3,9 +3,9 @@ This is the wiki page, currently it is barebones because I don't really know how
 Explosion action
      "on_entity_hit" //and/or// "on_block_hit": {
          "type": "create_expanded_potato_cannon:explosion",
-         "radius": 2.0, //Determines explosion power, including damage.
-         "causes_fire": false, //Determines if the explosion causes fire
-         "interaction": "block" //values: "none", "mob", "block", "tnt"
+         "radius": 2.0,     //Determines explosion power, including damage.
+         "causes_fire": false,     //Determines if the explosion causes fire
+         "interaction": "block"     //values: "none", "mob", "block", "tnt". Determines if the explosion damages terrain. "TNT" drops all items.
        }
 
 //Lightning action (Add both if you want it to work as intended)
