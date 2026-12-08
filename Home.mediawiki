@@ -9,7 +9,7 @@ Explosion action
          "interaction": "block"     # values: "none", "mob", "block", "tnt". Determines if the explosion damages terrain. "TNT" drops all items.
        }
 
-//Lightning action (Add both if you want it to work as intended)
+Lightning action (Add both if you want it to work as intended)
      "on_entity_hit": {
          "type": "create_expanded_potato_cannon:lightning_strike"
        },
